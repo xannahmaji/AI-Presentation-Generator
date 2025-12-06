@@ -1,0 +1,5 @@
+{
+  "name": "AI Presentation Generator",
+  "description": "An application that uses AI to generate visually appealing presentations from a text topic or by summarizing an uploaded document (PDF, DOCX, TXT). It uses Google Search to provide up-to-date information.",
+  "requestFramePermissions": []
+}
